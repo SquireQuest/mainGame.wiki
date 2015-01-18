@@ -1,5 +1,7 @@
 <html>
 
+<head>
+
 <style>
 #header {
 background-color: #996600;
@@ -8,8 +10,6 @@ height: 100px;
 text-align: center;
 }
 </style>
-
-<head>
 
 <div id="header">
 Hello, World!
